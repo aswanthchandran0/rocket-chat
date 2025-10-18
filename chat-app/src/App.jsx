@@ -21,9 +21,15 @@ const AppContent = () => {
 
 function App() {
   return (
-    <AuthProvider>
-      <AppContent />
-    </AuthProvider>
+  <>
+ <div className="flex flex-col bg-red-500 text-white p-4">
+  dfsdf
+  m
+</div>
+  </>
+    // <AuthProvider>
+    //   <AppContent />
+    // </AuthProvider>
   );
 }
 
